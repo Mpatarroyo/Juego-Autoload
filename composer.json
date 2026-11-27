@@ -1,0 +1,19 @@
+{
+    "name": "manuelpatarroyo/juego-autoload",
+    "description": "Juego Autoload",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/App/",
+            "DataBase\\": "src/DataBase/",
+            "View\\": "src/View/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Manuel",
+            "email": "M.patarroyo.19@gmail.com"
+        }
+    ],
+    "require": {}
+}
