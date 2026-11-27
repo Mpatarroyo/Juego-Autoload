@@ -9,30 +9,30 @@ class ComposerStaticInit3f6e206572c3bc5b79436ceee85c6679
     public static $prefixLengthsPsr4 = array (
         'V' =>
         array (
-            'View\\' => 5,
+            'Views\\' => 6,
         ),
-        'D' =>
+        'M' =>
         array (
-            'DataBase\\' => 9,
+            'Models\\' => 7,
         ),
-        'A' =>
+        'C' =>
         array (
-            'App\\' => 4,
+            'Controllers\\' => 12,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'View\\' =>
+        'Views\\' =>
         array (
-            0 => __DIR__ . '/../..' . '/src/View',
+            0 => __DIR__ . '/../..' . '/src/Views',
         ),
-        'DataBase\\' =>
+        'Models\\' =>
         array (
-            0 => __DIR__ . '/../..' . '/src/DataBase',
+            0 => __DIR__ . '/../..' . '/src/Models',
         ),
-        'App\\' =>
+        'Controllers\\' =>
         array (
-            0 => __DIR__ . '/../..' . '/src/App',
+            0 => __DIR__ . '/../..' . '/src/Controllers',
         ),
     );
 

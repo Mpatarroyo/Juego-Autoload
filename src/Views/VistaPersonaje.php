@@ -1,7 +1,7 @@
 <?php
 
 
-namespace View;
+namespace Views;
 
 class VistaPersonaje
 {

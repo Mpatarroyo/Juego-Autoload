@@ -1,11 +1,11 @@
 <?php
 
-namespace App\Controller;
+namespace Controllers;
 
-use DataBase\Models\Mago;
-use DataBase\Models\Tanque;
-use DataBase\Models\Guerrero;
-use View\VistaPersonaje;
+use Models\Mago;
+use Models\Tanque;
+use Models\Guerrero;
+use Views\VistaPersonaje;
 
 class PersonajeController
 {

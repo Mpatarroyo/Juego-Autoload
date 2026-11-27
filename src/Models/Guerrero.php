@@ -1,6 +1,6 @@
 <?php
 
-namespace DataBase\Models;
+namespace Models;
 
 class Guerrero extends Personaje
 {

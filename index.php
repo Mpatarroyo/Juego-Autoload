@@ -1,8 +1,8 @@
 <?php
 
 require __DIR__ . "/vendor/autoload.php";
-use View\VistaPersonaje;
-use App\Controller\PersonajeController;
+use Views\VistaPersonaje;
+use Controllers\PersonajeController;
 
 $vista = new VistaPersonaje();
 $controller = new PersonajeController($vista);
